@@ -1,0 +1,6 @@
+{
+  "name": "Smart Food Waste Management & Redistribution System",
+  "description": "A full-stack solution connecting donors, NGOs, and delivery agents to redistribute food, reduce food waste, and support communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
